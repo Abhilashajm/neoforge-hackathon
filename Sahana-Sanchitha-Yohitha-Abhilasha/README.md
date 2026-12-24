@@ -1,3 +1,9 @@
+## Team
+- Sahana B M
+- Sanchitha
+- Yohitha Reddy
+- Abhilasha J M
+
 # Handbook assistant that cites its sources
 
 A small RAG app that answers questions from a company handbook, links the sections it used, and says "I don't know." when the handbook has no answer. It uses FastEmbed (local embeddings), Qdrant (local index) and Ollama (llama3.2), all free and local.
